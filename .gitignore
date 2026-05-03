@@ -128,3 +128,22 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# cypress
+cypress_results.txt
+*.png
+
+# internal db
+qa_commerce.db
+
+# browserstack
+browserstack.log
+bs-local.log
+browserstack-cypress-report.json
+
+# others
+*.json
+!cypress/fixtures/locales/**/*.json
+.prettierignore
+.eslintignore
+.dockerignore
